@@ -1,0 +1,12 @@
+# generated output
+node_modules/
+dist/
+build/
+out/
+*.log
+*.tgz
+*.tar.gz
+transcripts*.tar.gz
+*.ndjson
+*.ndjson.gz
+.DS_Store
